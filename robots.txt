@@ -1,0 +1,13 @@
+# Ayanfe robots.txt, 26 Dec 2026.
+# Current live base: https://ayomide987.github.io/ayanfe-website/
+# DOMAIN SWAP: when ayanfe.app is live, change the Sitemap line below to
+# https://ayanfe.app/sitemap.xml (and swap the base in sitemap.xml + page
+# canonical/OG tags), then resubmit in Search Console / Bing.
+# Honest limit: crawlers only read robots.txt at a domain root. On GitHub
+# Pages this file is under /ayanfe-website/, so it has no effect there yet;
+# it becomes effective the day the site serves from the ayanfe.app root.
+# Until then, submit the sitemap URL directly in Search Console / Bing.
+User-agent: *
+Allow: /
+
+Sitemap: https://ayomide987.github.io/ayanfe-website/sitemap.xml

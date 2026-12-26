@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ayanfe sitemap, 26 Dec 2026.
+     Base is the current live site: https://ayomide987.github.io/ayanfe-website/
+     DOMAIN SWAP: when ayanfe.app is live, replace every
+     https://ayomide987.github.io/ayanfe-website/ below (and in robots.txt and the
+     canonical/OG tags in the five HTML pages) with https://ayanfe.app/ ,
+     then resubmit this sitemap in Google Search Console and Bing Webmaster Tools.
+     Note: on GitHub Pages this file sits under /ayanfe-website/, so submit its full
+     URL in Search Console; it only becomes the domain-root sitemap on ayanfe.app. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://ayomide987.github.io/ayanfe-website/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ayomide987.github.io/ayanfe-website/support.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ayomide987.github.io/ayanfe-website/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ayomide987.github.io/ayanfe-website/terms.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ayomide987.github.io/ayanfe-website/delete-account.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

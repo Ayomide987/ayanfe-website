@@ -164,8 +164,8 @@ h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;l
 a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 24px}
 .kicker{text-transform:uppercase;letter-spacing:.22em;font-size:.75rem;font-weight:700;color:var(--gold)}
 /* nav */
-nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(46,15,31,.88);backdrop-filter:blur(14px);color:var(--cream);border-bottom:1px solid rgba(201,162,75,.25)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.topnav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(46,15,31,.88);backdrop-filter:blur(14px);color:var(--cream);border-bottom:1px solid rgba(201,162,75,.25)}
+.topnav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;gap:12px;align-items:center;text-decoration:none}.brand img{width:40px;height:40px;border-radius:10px}
 .brand b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;letter-spacing:.01em}
 .brand small{display:block;font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:-6px}
@@ -252,11 +252,45 @@ footer h4{color:var(--cream);margin-bottom:14px;font-size:1rem}
 footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:hover{color:var(--gold)}
 .legal{border-top:1px solid rgba(201,162,75,.25);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem}
 @media(max-width:900px){.links a:not(.navcta){display:none}.hero{padding-top:118px}.hero .wrap,.show{grid-template-columns:1fr}.phones{height:560px;max-width:480px;margin:auto;width:100%}.phone{width:240px}.grid,.steps{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}.show.rev .shot{order:0}section{padding:72px 0}.badge.one{bottom:70px}}
+
+/* responsive/menu fixes 30 Dec */
+html,body{max-width:100%;overflow-x:hidden}img{max-width:100%;height:auto}
+.topnav{position:fixed;inset:0 0 auto;z-index:50}
+.links{align-items:center}.links a{white-space:nowrap;padding:10px 0}.navcta{padding:11px 20px!important}
+.store{min-height:58px;justify-content:center;min-width:210px}
+.store.disabled{cursor:default;opacity:.88;background:rgba(250,243,231,.96);border:1px solid rgba(201,162,75,.65);box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.store.disabled.ghost{background:rgba(250,243,231,.08);color:var(--cream)}
+.explore{display:flex;flex-wrap:wrap;gap:10px 26px;border-top:1px solid rgba(201,162,75,.25);margin-top:34px;padding-top:22px}
+.explore a{display:inline-block;margin:0;padding:8px 0}
+header:not(.hero){background:var(--noir);color:var(--cream);padding:16px 24px}
+main>section{padding-left:24px;padding-right:24px}
+.hero{overflow:hidden}.phones{max-width:100%}
+@media(max-width:900px){
+ .wrap{padding:0 20px}.links{gap:18px}.links a:not(.navcta){display:none}
+ .hero{padding-top:112px}.hero .wrap,.show{grid-template-columns:minmax(0,1fr);gap:34px}
+ .hero h1{font-size:clamp(2.75rem,13vw,4.2rem)}
+ .phones{height:540px;max-width:480px;margin:auto;width:100%}.phone{width:min(58vw,240px)}
+ .phone.a{left:2%}.phone.b{right:2%}.badge{max-width:72%;padding:10px 14px}.badge.one{left:0;bottom:82px}.badge.two{right:0;bottom:18px}
+ .grid,.steps,.prices{grid-template-columns:minmax(0,1fr)}.gal{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}
+ section{padding-top:68px;padding-bottom:68px}.show{gap:38px}.show .phone{width:min(78vw,300px)}
+ .strip{padding:18px 20px;letter-spacing:.16em;line-height:1.9}
+ main>section{padding-left:20px;padding-right:20px}
+}
+@media(max-width:560px){
+ .wrap{padding:0 18px}nav .wrap{height:64px}.brand{gap:9px;min-width:0}.brand img{width:36px;height:36px}.brand b{font-size:1.45rem}.brand small{font-size:.5rem;letter-spacing:.18em}
+ .navcta{padding:10px 15px!important;font-size:.92rem}
+ .hero{padding-top:100px}.lede{font-size:1.05rem}.cta{display:grid;grid-template-columns:1fr;width:100%}.store{width:100%;min-width:0;padding:13px 18px}
+ .trust{gap:10px 18px;margin-bottom:38px}.phones{height:470px}.phone{width:min(64vw,225px);border-width:8px;border-radius:34px}
+ .badge{font-size:.82rem}.badge b{font-size:1.05rem}.gal,.foot{grid-template-columns:minmax(0,1fr)}
+ .card,.price{padding:24px}.amount{font-size:2.8rem}details{padding:17px 18px}summary{line-height:1.4}
+ .legal{display:grid}.explore{display:grid;gap:2px}.explore a{padding:10px 0}
+ header:not(.hero){padding:14px 18px}main>section{padding-left:18px;padding-right:18px}
+}
 </style></head>
 <body>
-<nav><div class="wrap">
+<nav class="topnav"><div class="wrap">
 <a class="brand" href="#top"><img src="assets/app-icon-1024.png" alt="Ayanfe Chosen Arch icon"><span><b>Ayanfe</b><small>For the one you chose</small></span></a>
-<div class="links"><a href="#features">Features</a><a href="#ludo">Ludo</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navcta" href="https://app.ayanfe.online">Open Ayanfe</a></div>
+<div class="links"><a href="#features">Features</a><a href="#ludo">Games</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navcta" href="https://app.ayanfe.online">Open Ayanfe</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -266,8 +300,8 @@ footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:ho
 <p class="pron">Ayanfe — ah-YAHN-feh, “the one I specifically chose to love.”</p>
 <p class="lede">A private home for exactly two people who already chose each other. One honest question a day, romantic Ludo, Shed &amp; Spark cards, Word Arch, love letters that answer back, goals, dates and Care — in the same city, or on opposite sides of the world.</p>
 <div class="cta">
-<a class="store" href="https://app.ayanfe.online"><small>Open Ayanfe now</small>Start free together</a>
-<a class="store ghost" href="https://app.ayanfe.online"><small>Any phone</small>Open in your browser</a>
+<span class="store disabled" aria-disabled="true"><small>Download on</small>Play Store</span>
+<span class="store ghost disabled" aria-disabled="true"><small>Download on</small>Apple Store</span>
 </div>
 <div class="trust"><span><b>Not dating.</b> No strangers, no swiping</span><span><b>No ads.</b> No data sold</span><span><b>One price</b> per couple</span></div>
 </div>
@@ -278,7 +312,7 @@ footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:ho
 <div class="badge two"><b>Example: Lagos ↔ Toronto</b>8,932 km, one home</div>
 </div>
 </div>
-<div class="strip">Daily question · Romantic Ludo · Love letters · Goals · Dates · Care</div>
+<div class="strip">Daily question · Romantic games · Love letters · Goals · Dates · Care</div>
 </header>
 
 <main>
@@ -286,7 +320,7 @@ footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:ho
 <div class="head"><p class="kicker">Inside your home for two</p><h2>Small things, done together, every day.</h2><p>Not another chat thread. A place that belongs to the two of you — your names for each other, your clocks, your days together, and the kilometres between you when there are any.</p></div>
 <div class="grid">
 <article class="card"><div class="ic">?</div><h3>One question a day</h3><p>You both answer the same question. Neither sees the other’s answer until both have answered — then comes the reveal. Two minutes, small and honest.</p></article>
-<article class="card"><div class="ic">⚄</div><h3>Ludo, but romantic</h3><p>Real Ludo from two phones, wherever you are. Set a romantic stake before the first roll. Winner chooses the next date; loser writes the letter.</p></article>
+<article class="card"><div class="ic">⚄</div><h3>Games, but romantic</h3><p>Ludo, Shed &amp; Spark cards and Word Arch from two phones, wherever you are. Set a romantic stake before you start. Winner chooses the next date; loser writes the letter.</p></article>
 <article class="card"><div class="ic">✉</div><h3>Letters that answer back</h3><p>Send a sealed letter as a link. Your partner opens it in any browser — no account needed — and their answers come straight back to you.</p></article>
 <article class="card"><div class="ic">◎</div><h3>Goals you chase together</h3><p>Relationship goals across ten areas of life, both of you checking in, with a gentle weekly review: grateful, hard, hopeful.</p></article>
 <article class="card"><div class="ic">♥</div><h3>Dates where you actually are</h3><p>Plan with place, budget and countdown, shake the date jar for an idea, or cover a date for your partner. Same film, two cities counts.</p></article>
@@ -363,8 +397,8 @@ footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:ho
 <h2>Your home for two<br>is <em>open.</em></h2>
 <p>Ayanfe is open on the web now. Create your account, invite your partner, and your home for two begins today.</p>
 <div class="cta">
-<a class="store" href="https://app.ayanfe.online"><small>Open Ayanfe now</small>Start free together</a>
-<a class="store ghost" href="https://app.ayanfe.online"><small>Any phone</small>Open in your browser</a>
+<span class="store disabled" aria-disabled="true"><small>Download on</small>Play Store</span>
+<span class="store ghost disabled" aria-disabled="true"><small>Download on</small>Apple Store</span>
 </div>
 <p style="margin-top:26px;font-size:.92rem">Adults 18+. Built in Nigeria, made for everywhere.</p>
 </div></section>
@@ -374,11 +408,11 @@ footer a{display:block;text-decoration:none;margin:8px 0;opacity:.88}footer a:ho
 <div class="foot">
 <div><a class="brand" href="#top"><img src="assets/app-icon-1024.png" alt=""><span><b style="color:var(--cream)">Ayanfe</b><small>For the one you chose</small></span></a>
 <p style="margin-top:18px;max-width:300px">A private home for two people who already chose each other. Not dating. Not therapy. Just the two of you.</p></div>
-<div><h4>App</h4><a href="#features">Features</a><a href="#ludo">Romantic Ludo</a><a href="#pricing">Pricing</a><a href="https://app.ayanfe.online">Download</a></div>
+<div><h4>App</h4><a href="#features">Features</a><a href="#ludo">Romantic games</a><a href="#pricing">Pricing</a><a href="https://app.ayanfe.online">Open Ayanfe</a></div>
 <div><h4>Support</h4><a href="support.html">Support &amp; FAQ</a><a href="delete-account.html">Delete account</a></div>
 <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
 </div>
+<div class="explore" aria-label="Explore Ayanfe"><a href="ludo-for-couples.html">Games for couples</a><a href="long-distance-couples-app.html">Long-distance couples</a><a href="love-letter.html">Love letters</a><a href="daily-questions-for-couples.html">Daily questions</a></div>
 <div class="legal"><span>© 2026 Ayanfe. All rights reserved.</span><span>18+ · Care predictions are estimates only — not medical or contraception advice.</span></div>
 </div></footer>
-<nav class="links" aria-label="Explore Ayanfe"><a href="ludo-for-couples.html">Ludo for couples</a> <a href="long-distance-couples-app.html">Long-distance couples</a> <a href="love-letter.html">Love letters</a> <a href="daily-questions-for-couples.html">Daily questions</a></nav>
 </body></html>
